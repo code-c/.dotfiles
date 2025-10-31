@@ -98,12 +98,13 @@ zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 # Aliases
 alias ls='ls --color'
 alias vim='nvim'
-alias c='clear && ls'
+alias cl='clear && ls'
 alias get_idf='. $HOME/esp/esp-idf/export.sh'
 alias start_dictation='nerd-dictation begin'
 alias stop_dictation='nerd-dictation end'
 alias cat='ccat' #colorize cat
 alias less='cless' #colorize less
+alias update='sudo apt update && sudo apt full-upgrade -y'
 
 # Shell integrations
 eval "$(zoxide init --cmd cd zsh)"
